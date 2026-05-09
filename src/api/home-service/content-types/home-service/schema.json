@@ -1,0 +1,39 @@
+{
+  "kind": "collectionType",
+  "collectionName": "home_services",
+  "info": {
+    "singularName": "home-service",
+    "pluralName": "home-services",
+    "displayName": "Home Service"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Title": {
+      "type": "string"
+    },
+    "Description": {
+      "type": "blocks"
+    },
+    "keypoint1": {
+      "type": "string"
+    },
+    "keypoint2": {
+      "type": "string"
+    },
+    "keypoint3": {
+      "type": "string"
+    },
+    "keypoint4": {
+      "type": "string"
+    },
+    "icon_import": {
+      "type": "string"
+    },
+    "icon": {
+      "type": "string"
+    }
+  }
+}

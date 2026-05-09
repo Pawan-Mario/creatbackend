@@ -1,0 +1,33 @@
+{
+  "kind": "singleType",
+  "collectionName": "abouts",
+  "info": {
+    "singularName": "about",
+    "pluralName": "abouts",
+    "displayName": "About"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "happy_Client": {
+      "type": "string"
+    },
+    "project_done": {
+      "type": "string"
+    },
+    "satisfaction_Rate": {
+      "type": "string"
+    },
+    "years_Experience": {
+      "type": "string"
+    }
+  }
+}

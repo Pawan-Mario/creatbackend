@@ -1,0 +1,27 @@
+{
+  "kind": "singleType",
+  "collectionName": "color_websites",
+  "info": {
+    "singularName": "color-website",
+    "pluralName": "color-websites",
+    "displayName": "color_website"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Color_code1": {
+      "type": "string"
+    },
+    "color_code2": {
+      "type": "string"
+    },
+    "Default": {
+      "type": "boolean"
+    },
+    "background_code": {
+      "type": "string"
+    }
+  }
+}

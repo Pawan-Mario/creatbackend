@@ -1,0 +1,45 @@
+{
+  "collectionName": "components_layout_category_layouts",
+  "info": {
+    "displayName": "category-layout"
+  },
+  "options": {},
+  "attributes": {
+    "category_name": {
+      "type": "string"
+    },
+    "enable_span": {
+      "type": "boolean"
+    },
+    "col_span": {
+      "type": "integer",
+      "conditions": {
+        "visible": {
+          "==": [
+            {
+              "var": "enable_span"
+            },
+            true
+          ]
+        }
+      }
+    },
+    "row_span": {
+      "type": "integer",
+      "conditions": {
+        "visible": {
+          "==": [
+            {
+              "var": "enable_span"
+            },
+            true
+          ]
+        }
+      }
+    },
+    "postion_no": {
+      "type": "integer"
+    }
+  },
+  "config": {}
+}

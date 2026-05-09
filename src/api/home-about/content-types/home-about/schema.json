@@ -1,0 +1,30 @@
+{
+  "kind": "singleType",
+  "collectionName": "home_abouts",
+  "info": {
+    "singularName": "home-about",
+    "pluralName": "home-abouts",
+    "displayName": "Home About"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "header": {
+      "type": "blocks"
+    },
+    "title": {
+      "type": "blocks"
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "title2": {
+      "type": "blocks"
+    },
+    "description2": {
+      "type": "blocks"
+    }
+  }
+}

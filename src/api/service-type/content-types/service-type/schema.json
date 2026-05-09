@@ -1,0 +1,58 @@
+{
+  "kind": "collectionType",
+  "collectionName": "service_types",
+  "info": {
+    "singularName": "service-type",
+    "pluralName": "service-types",
+    "displayName": "Service Type"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "Title": {
+      "type": "blocks"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "short_Description": {
+      "type": "text"
+    },
+    "long_Description": {
+      "type": "blocks"
+    },
+    "client": {
+      "type": "string"
+    },
+    "service": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::service.service"
+    },
+    "Year": {
+      "type": "date"
+    },
+    "items": {
+      "type": "component",
+      "component": "gallery.grid-item",
+      "repeatable": true
+    },
+    "categories_layout": {
+      "type": "component",
+      "component": "layout.category-layout",
+      "repeatable": true
+    }
+  }
+}

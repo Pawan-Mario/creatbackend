@@ -1,0 +1,39 @@
+{
+  "kind": "singleType",
+  "collectionName": "contact_details",
+  "info": {
+    "singularName": "contact-detail",
+    "pluralName": "contact-details",
+    "displayName": "Contact Detail"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "email": {
+      "type": "email"
+    },
+    "phone": {
+      "type": "biginteger"
+    },
+    "location": {
+      "type": "string"
+    },
+    "instagram": {
+      "type": "text"
+    },
+    "LinkedIn": {
+      "type": "text"
+    },
+    "Behance": {
+      "type": "text"
+    },
+    "Youtube": {
+      "type": "text"
+    },
+    "Dribble": {
+      "type": "text"
+    }
+  }
+}

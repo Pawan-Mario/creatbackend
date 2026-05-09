@@ -1,0 +1,51 @@
+{
+  "kind": "singleType",
+  "collectionName": "about_values",
+  "info": {
+    "singularName": "about-value",
+    "pluralName": "about-values",
+    "displayName": "About value"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title1": {
+      "type": "string"
+    },
+    "description1": {
+      "type": "text"
+    },
+    "title2": {
+      "type": "string"
+    },
+    "description2": {
+      "type": "text"
+    },
+    "title3": {
+      "type": "string"
+    },
+    "description3": {
+      "type": "text"
+    },
+    "title4": {
+      "type": "string"
+    },
+    "description4": {
+      "type": "text"
+    },
+    "title5": {
+      "type": "string"
+    },
+    "description5": {
+      "type": "text"
+    },
+    "title6": {
+      "type": "string"
+    },
+    "description6": {
+      "type": "text"
+    }
+  }
+}

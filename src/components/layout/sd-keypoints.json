@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_layout_sd_keypoints",
+  "info": {
+    "displayName": "SD_Keypoints"
+  },
+  "options": {},
+  "attributes": {
+    "keypoint": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

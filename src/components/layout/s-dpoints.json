@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_layout_s_dpoints",
+  "info": {
+    "displayName": "SDpoints"
+  },
+  "options": {},
+  "attributes": {
+    "points": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}
